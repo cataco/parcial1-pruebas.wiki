@@ -40,6 +40,12 @@ Dado el alcance del curso y el tiempo para implementar las pruebas para cada apl
 Vamos a implementar pruebas automáticas de dichos flujos de E2E, para lo cual debemos soportar pruebas para aplicaciones web y móviles. 
  
 # 6. Infraestructura
+Las pruebas serán ejecutadas usando una máquina local MacBook Pro, procesador Intel core i7, ram de 16 GB y sistema operativo macOS Catalina.
+
+Para las pruebas Todoist, se hará uso de los browsers chrome y firefox. Para las pruebas de RedReader, se hará usando un emulador de Android Studio.
 
 # 7. Arquitectura de framework de ejecución de pruebas
+## Pruebas de aplicación web
+
+## Pruebas de aplicación movil
 
