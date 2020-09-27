@@ -39,5 +39,7 @@ Dado el alcance del curso y el tiempo para implementar las pruebas para cada apl
 # 5. Técnicas
 Vamos a implementar pruebas automáticas de dichos flujos de E2E, para lo cual debemos soportar pruebas para aplicaciones web y móviles. 
  
-# 6. Arquitectura de framework de ejecución de pruebas
+# 6. Infraestructura
+
+# 7. Arquitectura de framework de ejecución de pruebas
 
