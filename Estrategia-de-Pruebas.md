@@ -46,9 +46,9 @@ Para las pruebas Todoist, se hará uso de los browsers chrome y firefox. Para la
 
 # 7. Herramientas para implementación y ejecución de pruebas
 ## Pruebas de aplicación web
-* Cypress: cypress será usado como framework para implementar pruebas de UI, usando como lenguaje javascript. Se hará uso de los comandos personalizados que pueden crearse con cypress para que estos puedan ser llamados desde las pruebas. Se creara un archivo .command.js cada uno de los módulos principales a probar: login, task y project, con el fin de implementar en cada uno los pasos o funciones necesarias para cada uno de los flujos.
+* **Cypress**: cypress será usado como framework para implementar pruebas de UI, usando como lenguaje javascript. Se hará uso de los comandos personalizados que pueden crearse con cypress para que estos puedan ser llamados desde las pruebas. Se creara un archivo .command.js cada uno de los módulos principales a probar: login, task y project, con el fin de implementar en cada uno los pasos o funciones necesarias para cada uno de los flujos.
 
-* Mochawasome: dependencia que permite la generación de reportes json y/o html con los resultados de la ejecución
+* **Mochawasome**: dependencia que permite la generación de reportes json y/o html con los resultados de la ejecución
 
 ## Pruebas de aplicación movil
 
