@@ -44,8 +44,11 @@ Las pruebas serán ejecutadas usando una máquina local MacBook Pro, procesador 
 
 Para las pruebas Todoist, se hará uso de los browsers chrome y firefox. Para las pruebas de RedReader, se hará usando un emulador de Android Studio.
 
-# 7. Arquitectura de framework de ejecución de pruebas
+# 7. Herramientas para implementación y ejecución de pruebas
 ## Pruebas de aplicación web
+* Cypress: cypress será usado como framework para implementar pruebas de UI, usando como lenguaje javascript. Se hará uso de los comandos personalizados que pueden crearse con cypress para que estos puedan ser llamados desde las pruebas. Se creara un archivo .command.js cada uno de los módulos principales a probar: login, task, project.
+
+* Mochawasome: dependencia que permite la generación de reportes json y/o html con los resultados de la ejecución
 
 ## Pruebas de aplicación movil
 
