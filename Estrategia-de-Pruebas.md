@@ -9,7 +9,7 @@ El equipo encargado de el proceso de pruebas esta confirmado por 1 ingenieros co
 
 **2. Cobertura**
 
-* Se espera lograr una cobertura de flujos principales de la aplicación web capaz de hacer validaciones necesarias para una regresión. 
+* Se espera lograr una cobertura de flujos principales de la aplicación web capaz de hacer validaciones necesarias para una regresión. Las funcionalidades Premium no están incluidas en el alcance de esta estrategia.
 * Para la aplicación movil se busca lograr la cobertura necesaria para detectar 10 bugs inyectados.
 
 **3. Contexto de uso**
@@ -20,7 +20,7 @@ El equipo encargado de el proceso de pruebas esta confirmado por 1 ingenieros co
 
 # 2. Objetivos
 * Diseñar e implementer una suite de pruebas para Todoist que puedan ser usadas en una regresión, de tal forma que sea posible detectar si se mantiene la calidad de la app después de que se apliquen cambios.
-* Diseñar e implementer una suite de pruebas para RedReader de tal manera que pueda defectos los defectos inyectados en la ultima versión de la aplicación.
+* Diseñar e implementer una suite de pruebas para RedReader de tal manera que pueda detectar los defectos inyectados en la ultima versión de la aplicación.
 
 # 3. Funcionalidades a Probar
 Para conocer las principales a probar por favor ver el listado para cada una de las aplicaciones en el siguiente link:
