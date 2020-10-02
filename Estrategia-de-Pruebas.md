@@ -37,6 +37,7 @@ Para conocer las principales a probar por favor ver el listado para cada una de 
 4. Menu de temas
 5. Menus de cuentas
 6. Ver detalle de publicaciones
+7. Front Page
 
 # 4. Niveles
 Dado el alcance del curso y el tiempo para implementar las pruebas para cada aplicación el nivel en el que nos enfocaremos será el más alto de la pirámide de automatización, es decir pruebas de sistema tipo E2E sobre la UI de cada aplicación bajo pruebas. 
