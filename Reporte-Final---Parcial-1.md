@@ -8,7 +8,7 @@ El primer paso para dar solución a los puntos planteados, fué diseñar una est
 
 # Reportes
 ## Todoist
-En este [Link](https://github.com/cataco/parcial1-pruebas/tree/master/cypress) puede encontrar el código fuente de estas pruebas. Como resultado de la ejecución de pruebas de la ejecución de la suite de pruebas obtuvimos este reporte:
+En este [Link](https://github.com/cataco/parcial1-pruebas/tree/master/cypress) puede encontrar el código fuente de estas pruebas. Como resultado de la ejecución de pruebas de la ejecución de la suite de pruebas obtuvimos este [reporte](https://github.com/cataco/parcial1-pruebas/tree/master/cypress/results):
 
 ![](https://github.com/cataco/parcial1-pruebas/blob/master/resultados%20cypress.png)
 
