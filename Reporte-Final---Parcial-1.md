@@ -19,4 +19,13 @@ Como resultado de la ejecución de pruebas de la ejecución de la suite de prueb
 
 # Defectos Encontrados
 Los defectos encontrados para la aplicación Redreader son los siguientes:
-1. 
+
+1. La opción del menu "Accounts" no despliega ninguna modal.
+Resultado esperado: La opción del menu "Accounts" debe mostrar la modal con las cuentas asociadas.
+Test Automático asociado: _validateAccountsModalIsDisplayed_
+
+2. La opción del menu "Themes" despliega la modal de cuentas.
+Resultado esperado: La opción del menu "Themes" debe mostrar la modal con los diferentes temas disponibles.
+Test Automático asociado: _validateThemesModalIsDisplayed_
+
+3. 
