@@ -39,6 +39,7 @@ Para conocer las principales a probar por favor ver el listado para cada una de 
 6. Ver detalle de publicaciones
 7. Novedades
 8. Cambio de tema 
+9. settings
 
 # 4. Niveles
 Dado el alcance del curso y el tiempo para implementar las pruebas para cada aplicación el nivel en el que nos enfocaremos será el más alto de la pirámide de automatización, es decir pruebas de sistema tipo E2E sobre la UI de cada aplicación bajo pruebas. 
@@ -59,7 +60,7 @@ Para las pruebas Todoist, se hará uso de los browsers chrome. Para las pruebas 
 
 * **Mochawasome**: dependencia que permite la generación de reportes json y/o html con los resultados de la ejecución
 
-## Pruebas de aplicación movil
+## Pruebas de aplicación movil(debido a limitaciones de sistema cada desarrollador utilizara un lenguaje diferente para hacer las pruebas y al final las pruebas se correrán en el mismo equipo )
 * **Java**: como lenguaje de programación.
 
 * **Appium**: será usado como el framework para implementar las pruebas y poder interactuar con la aplicación.
@@ -67,4 +68,6 @@ Para las pruebas Todoist, se hará uso de los browsers chrome. Para las pruebas 
 * **TestNG**: framework usado para ejecutar las pruebas y hacer uso de sus hooks para preparar el ambiente de pruebas.
 
 * **Android Studio**: para correr el emulador del dispositivo usado para correr las pruebas.
+
+* **Python**: como lenguaje de programación.
 
