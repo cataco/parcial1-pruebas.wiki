@@ -19,6 +19,7 @@ Como resultado de la ejecución de pruebas de la ejecución de la suite de prueb
 
 Screenshot de la ejecución:
 
+![](https://github.com/cataco/parcial1-pruebas/blob/master/resultados%20java.png)
 
 **2. Reporte de pruebas implementadas con Python**
 
@@ -26,11 +27,31 @@ Screenshot de la ejecución:
 Los defectos encontrados para la aplicación Redreader son los siguientes:
 
 1. La opción del menu "Accounts" no despliega ninguna modal.
+
 Resultado esperado: La opción del menu "Accounts" debe mostrar la modal con las cuentas asociadas.
+
 Test Automático asociado: _validateAccountsModalIsDisplayed_
 
 2. La opción del menu "Themes" despliega la modal de cuentas.
+
 Resultado esperado: La opción del menu "Themes" debe mostrar la modal con los diferentes temas disponibles.
+
 Test Automático asociado: _validateThemesModalIsDisplayed_
 
-3. 
+3. El botón de Front Page redirige a la sección de All Subreddits.
+
+Resultado esperado: El botón de Front Page redirige a la sección de Front Page.
+
+Test Automático asociado: _validateFrontPageNavigation_
+
+4. El botón de All Subreddits redirige a la sección de Front Page.
+
+Resultado esperado: El botón de All Subreddits redirige a la sección de All Subreddits.
+
+Test Automático asociado: _validateSubredditsNavigation_
+
+5. El botón de All Subreddits redirige a la sección de Front Page.
+
+Resultado esperado: El botón de All Subreddits redirige a la sección de All Subreddits.
+
+Test Automático asociado: _validateSubredditsNavigation_
