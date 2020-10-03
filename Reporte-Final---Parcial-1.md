@@ -14,6 +14,7 @@ Como resultado de la ejecución de pruebas de la ejecución de la suite de prueb
 Como resultado de la ejecución de pruebas de la ejecución de la suite de pruebas obtuvimos estos reportes:
 
 **1. Reporte de pruebas implementadas con Java**
+[Reporte](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/Test%20Results%20-%20RedReaderTests.html) generado con TestNG.
 
 **2. Reporte de pruebas implementadas con Python**
 
