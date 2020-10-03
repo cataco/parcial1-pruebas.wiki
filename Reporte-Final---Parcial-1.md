@@ -96,3 +96,17 @@ Resultado esperado: Al instalar la aplicación y acceder por primera vez, la apl
 
 Test Automático asociado: [initial modal test](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/test_init_message.py).
 Videos asociados al test: [initial modal test clean](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/recording/test_whats_new_page2020_10_03_142505.mp4), [initial modal test modified](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/recording/test_login_text2020_10_03_142448.mp4).
+
+**11. texto de opciones en subreddit.**
+
+Resultado esperado: al mantener precionado un subreddit este me abre una lista de acciones que puedo realizar, esta lista se debe mantener en todo momento.
+
+Test Automático asociado: [initial modal test](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/test_subreddit_menu_names.py).
+Videos asociados al test: [initial modal test clean](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/recording/test_menu_names2020_10_03_163554.mp4), [initial modal test modified](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/recording/test_menu_names2020_10_03_163104.mp4).
+
+**12. pin un subreddit al home.**
+
+Resultado esperado: al acceder al menu de un subreddit debo tener la opcion de añadir el subreddit al home.
+
+Test Automático asociado: [initial modal test](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/test_pin_subreddit.py).
+Videos asociados al test: [initial modal test clean](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/recording/test_pinned2020_10_03_163522.mp4), [initial modal test modified](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/recording/test_pinned2020_10_03_163036.mp4).
