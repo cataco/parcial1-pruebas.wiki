@@ -12,6 +12,11 @@ Como resultado de la ejecución de pruebas de la ejecución de la suite de prueb
 
 ## Redreader
 Como resultado de la ejecución de pruebas de la ejecución de la suite de pruebas obtuvimos estos reportes:
+
 **1. Reporte de pruebas implementadas con Java**
 
 **2. Reporte de pruebas implementadas con Python**
+
+# Defectos Encontrados
+Los defectos encontrados para la aplicación Redreader son los siguientes:
+1. 
