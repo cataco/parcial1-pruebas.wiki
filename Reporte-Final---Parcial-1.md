@@ -24,7 +24,7 @@ Screenshot de la ejecución:
 ![](https://github.com/cataco/parcial1-pruebas/blob/master/resultados%20java.png)
 
 **2. Reporte de pruebas implementadas con Python**
-En este [Link](https://github.com/cataco/parcial1-pruebas/tree/master/appiumframework/src/main/test/python) puede encontrar el código fuente de las pruebas implementadas con python al igual que una guia para poder correr las pruebas y generar los reportes. Los test de python se generaron utilizando pytest-html, a su vez se grabo cada test para mostrar el flujo que se corrio:
+En este [Link](https://github.com/cataco/parcial1-pruebas/tree/master/appiumframework/src/main/test/python) puede encontrar el código fuente de las pruebas implementadas con python al igual que una guia para poder correr las pruebas y generar los reportes. Los test de python se generaron utilizando pytest-html, a su vez se grabo cada test para mostrar el flujo que se corrio. Para mas informacion acceder a los siguientes links:
 [Reporte app Limpia](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/reports/report_clean.html).
 [Reporte app modificada](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/reports/report_modified.html).
 [videos de pruebas realizadas](https://github.com/cataco/parcial1-pruebas/tree/master/appiumframework/src/main/test/python/recording).
