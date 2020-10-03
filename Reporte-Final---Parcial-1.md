@@ -8,9 +8,10 @@ El primer paso para dar solución a los puntos planteados, fué diseñar una est
 
 # Reportes
 ## Todoist
-Como resultado de la ejecución de pruebas de la ejecución de la suite de pruebas obtuvimos este reporte.
+En este [Link](https://github.com/cataco/parcial1-pruebas/tree/master/cypress) puede encontrar el código fuente de estas pruebas.Como resultado de la ejecución de pruebas de la ejecución de la suite de pruebas obtuvimos este reporte.
 
 ## Redreader
+En este [Link](https://github.com/cataco/parcial1-pruebas/tree/master/appiumframework/src/test/java/com/redreader) puede encontrar el código fuente de las pruebas implementadas con Java.
 Como resultado de la ejecución de pruebas de la ejecución de la suite de pruebas obtuvimos estos reportes:
 
 **1. Reporte de pruebas implementadas con Java**
