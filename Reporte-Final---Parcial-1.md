@@ -1,0 +1,17 @@
+# Introducción
+En este documento se presenta el reporte final para describir el proceso y resultado de la implementación de pruebas automáticas nivel de sistema para la aplicación web Todoist ya la aplicación movil RedReader.
+
+Este parcial es presentado por Carlos Daza y Catalina Córdoba.
+
+# Estrategia de Pruebas
+El primer paso para dar solución a los puntos planteados, fué diseñar una estrategia de Pruebas para atacar las necesidad puntuales de pruebas de cada aplicación. Puede ver la estrategia en este [Link](https://github.com/cataco/parcial1-pruebas/wiki/Estrategia-de-Pruebas).
+
+# Reportes
+## Todoist
+Como resultado de la ejecución de pruebas de la ejecución de la suite de pruebas obtuvimos este reporte.
+
+## Redreader
+Como resultado de la ejecución de pruebas de la ejecución de la suite de pruebas obtuvimos estos reportes:
+**1. Reporte de pruebas implementadas con Java**
+
+**2. Reporte de pruebas implementadas con Python**
