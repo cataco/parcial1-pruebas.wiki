@@ -24,6 +24,10 @@ Screenshot de la ejecución:
 ![](https://github.com/cataco/parcial1-pruebas/blob/master/resultados%20java.png)
 
 **2. Reporte de pruebas implementadas con Python**
+En este [Link](https://github.com/cataco/parcial1-pruebas/tree/master/appiumframework/src/main/test/python) puede encontrar el código fuente de las pruebas implementadas con python al igual que una guia para poder correr las pruebas y generar los reportes. Los test de python se generaron utilizando pytest-html, a su vez se grabo cada test para mostrar el flujo que se corrio:
+[Reporte app Limpia](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/reports/report_clean.html).
+[Reporte app modificada](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/reports/report_modified.html).
+[videos de pruebas realizadas](https://github.com/cataco/parcial1-pruebas/tree/master/appiumframework/src/main/test/python/recording).
 
 # Defectos Encontrados
 Los defectos encontrados para la aplicación Redreader son los siguientes:
@@ -57,3 +61,38 @@ Test Automático asociado: _validateSubredditsNavigation_
 Resultado esperado: Al insertar un subreddit en la pagina principal, este aparece en la pagina principal bajo la sección 'Pinned Subreddits'.
 
 Test Automático asociado: _validateSubredditPinnedToHomePage_
+
+**6. Crash cuando cambia tema desde settings.**
+
+Resultado esperado: Se espera que el estilo cambie al regresar a la pagina de inicio.
+
+Test Automático asociado: [change theme test](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/test_change_theme_settings.py).
+Videos asociados al test: [change theme test clean](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/recording/test_settings_change_theme2020_10_03_142419.mp4), [change theme test modified](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/recording/test_settings_change_theme2020_10_03_142057.mp4).
+
+**7. Tema inicial es rojo pero sale titulo rosado.**
+
+Resultado esperado: El estilo de la aplicación es coherente con el estilo seleccionado por el usuario.
+
+Test asociado: Este bug se encontró al momento de realizar la exploración de la aplicación. Debido a que es una aplicación nativa y appium no permite ver los estilos, no se generaron test automáticos para este bug. Para ver el problema se puede utilizar cualquiera de los videos que se tienen para las otras pruebas
+
+**8. Whats New -> invertido con License.**
+
+Resultado esperado: Se espera que los elementos de la aplicación mantengan el mismo orden en cualquier iteracion.
+
+Test Automático asociado: [Apout options order test](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/test_about_menu.py).
+Videos asociados al test: [Apout options order test clean](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/recording/test_order_about_menu2020_10_03_142359.mp4), [Apout options order test modified](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/recording/test_order_about_menu2020_10_03_142037.mp4).
+
+
+**9. Whats New lleva a pagina principal o modal en vez d ir a pagina de whats new.**
+
+Resultado esperado: Se espera poder acceder a la pagina de whats new al seguir el flujo especifico.
+
+Test Automático asociado: [Whats new page test](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/test_whats_new_page.py).
+Videos asociados al test: [Whats new page test clean](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/recording/test_whats_new_page2020_10_03_142505.mp4), [Whats new page test modified](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/recording/test_whats_new_page2020_10_03_142139.mp4).
+
+**10. Modal de login por primera vez dice miso y no accounts.**
+
+Resultado esperado: Al instalar la aplicación y acceder por primera vez, la aplicación muestra un modal de login, en este modal los elementos se deben mantener con los textos esperados y el orden esperado.
+
+Test Automático asociado: [initial modal test](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/test_init_message.py).
+Videos asociados al test: [initial modal test clean](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/recording/test_whats_new_page2020_10_03_142505.mp4), [initial modal test modified](https://github.com/cataco/parcial1-pruebas/blob/master/appiumframework/src/main/test/python/recording/test_login_text2020_10_03_142448.mp4).
