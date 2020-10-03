@@ -37,7 +37,8 @@ Para conocer las principales a probar por favor ver el listado para cada una de 
 4. Menu de temas
 5. Menus de cuentas
 6. Ver detalle de publicaciones
-7. Front Page
+7. Novedades
+8. Cambio de tema 
 
 # 4. Niveles
 Dado el alcance del curso y el tiempo para implementar las pruebas para cada aplicación el nivel en el que nos enfocaremos será el más alto de la pirámide de automatización, es decir pruebas de sistema tipo E2E sobre la UI de cada aplicación bajo pruebas. 
@@ -63,7 +64,7 @@ Para las pruebas Todoist, se hará uso de los browsers chrome. Para las pruebas 
 
 * **Appium**: será usado como el framework para implementar las pruebas y poder interactuar con la aplicación.
 
-* **JUnit**: framework usado para ejecutar las pruebas y hacer uso de sus hooks para preparar el ambiente de pruebas.
+* **TestNG**: framework usado para ejecutar las pruebas y hacer uso de sus hooks para preparar el ambiente de pruebas.
 
 * **Android Studio**: para correr el emulador del dispositivo usado para correr las pruebas.
 
