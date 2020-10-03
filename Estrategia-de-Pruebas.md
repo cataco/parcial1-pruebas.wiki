@@ -5,7 +5,7 @@ Se cuenta con un tiempo total de 1 Sprints de 1 semana para cubrir pruebas autom
 * Suite de pruebas para aplicación web Todoist
 * Suite de pruebas para la aplicación movil RedReader.
 
-El equipo encargado de el proceso de pruebas esta confirmado por 1 ingenieros con una dedicación semanal de 8 horas.
+El equipo encargado de el proceso de pruebas esta confirmado por 2 ingenieros con una dedicación semanal de 8 horas cada uno.
 
 **2. Cobertura**
 
